@@ -9,7 +9,7 @@ Configure npm to manage JavaScript packages such as frameworks and libraries.
       2. Find and select the _npm Configuration File_ template.
       3. Click Add.
 3. Open a command prompt to your project's root directory.
-   - By adding an external tool in Visual Studio, you can set up a menu item to open such a command prompt:
+   - By adding an external tool in Visual Studio, you can set up a menu item that will open such a command prompt:
         - Title: Command Prompt
         - Command: C:\WINDOWS\system32\cmd.exe
         - Arguments: /k "C:\Program Files\nodejs\nodevars.bat"
