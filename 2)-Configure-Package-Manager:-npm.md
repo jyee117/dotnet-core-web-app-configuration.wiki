@@ -17,3 +17,9 @@ Configure npm to manage JavaScript packages such as frameworks and libraries.
         - (This assumes NodeJS and npm are installed.)
 4. From the command prompt, run: `npm install`
    - A _node_modules_ folder will be created in the project root directory, which will contain your npm packages, as defined in _package.json_.
+
+## Installing npm Packages
+Search for npm packages at: [https://npmsearch.com/](https://npmsearch.com/)
+
+To install a package used in development: `npm i -D <package-name>`  
+To install a package used in your application: `npm i -S <package-name>`
