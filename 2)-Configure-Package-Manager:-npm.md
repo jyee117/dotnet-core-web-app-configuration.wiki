@@ -4,6 +4,7 @@ Configure npm to manage JavaScript packages such as frameworks and libraries.
 1. Install npm on your computer.  
    - Set it up to use from command prompt.
 2. Create a package.json npm configuration file in your project's root directory.
+   - The package.json in this repository includes packages for Webpack, with SASS and React (ES6) transpiling modules.
    - To create a default package.json:
       1. Right click on your project, Add > New Item.
       2. Find and select the _npm Configuration File_ template.
