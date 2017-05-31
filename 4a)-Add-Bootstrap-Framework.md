@@ -1,7 +1,7 @@
-# Configuring Project to Use Bootstrap
+# Configuring Your Project To Use The Bootstrap Framework
 In step 3, we already configured Webpack to transpile SASS style sheets into CSS. With this in place, we can now add the Bootstrap framework to the project.
 
-## Adding the Bootstrap files.
+## Adding the Bootstrap files
 1. Download Bootstrap SASS.
    - [http://getbootstrap.com/getting-started/](http://getbootstrap.com/getting-started/)
    - Extract the _assets_ folder from the downloaded archive. Because we're using webpack, we don't need any of the other files.
@@ -10,7 +10,7 @@ In step 3, we already configured Webpack to transpile SASS style sheets into CSS
 3. Copy the _fonts_ and _javascripts_ folders into the _/src/_ folder in your project.
    - Exclude the _bootstrap.min.js_ and _bootstrap-sprockets.js_ files from the _javascripts_ folder.
 
-## Configuring the Website to use Bootstrap
+## Setting Up Your Website to Use Bootstrap
 1. Add `import './styles/_bootstrap.scss';` to _index.js_.
 2. Add `import './javascripts/bootstrap.js';` to _index.js_.
 3. Run Webpack to generate the site assets in wwwroot.
