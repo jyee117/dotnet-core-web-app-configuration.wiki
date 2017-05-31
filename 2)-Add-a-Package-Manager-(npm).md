@@ -1,5 +1,5 @@
-# Add a Package Manager
-Configure npm to manage JavaScript packages such as frameworks and libraries.
+# Add a Package Manager (npm)
+Set up npm to manage JavaScript packages such as frameworks and libraries.
 
 1. Install npm on your computer.  
    - Set it up to use from command prompt.
