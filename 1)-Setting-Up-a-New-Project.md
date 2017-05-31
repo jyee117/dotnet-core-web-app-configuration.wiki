@@ -1,5 +1,5 @@
-# Create a New Project
-Create a new .NET Core Web Application project.
+# Setting Up a New Project
+Setting up a new .NET Core Web Application.
 
 # Clean the Project
 1. Remove example content. (e.g. About/Contact views, including their action methods and navigation links.)
