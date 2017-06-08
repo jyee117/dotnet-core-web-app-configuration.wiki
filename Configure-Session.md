@@ -3,7 +3,6 @@ Configure the session to enable session data storage. This allows you to use Tem
 
 
 ## Add Session to the Startup Class
-Note: The suggested placement of this code may not be required for session to work.
 1. Install the session NuGet package (from the Package Manager Console):
 ```
 Install-Package Microsoft.AspNetCore.Session
@@ -18,7 +17,7 @@ services.AddSession(options =>
     });
 ```
    - Adjust the `TimeSpan.FromHours()` call to a different time amount if needed.
-3. In the _Configure()_ method, add the session middleware after the `app.UseStaticFiles()` line:
+3. In the _Configure()_ method, add the session middleware before the `app.UseMvc()` line:
 ```
 app.UseSession();
 ```
