@@ -1,5 +1,5 @@
-# Add Areas
-Add areas, which each have their own MVC structure, to your project.
+# Configure Areas
+Configure areas, which each have their own MVC structure, to your project.
 
 ## Create Area Folder Structure
 1. Add an _/Areas_ folder to the project root.
